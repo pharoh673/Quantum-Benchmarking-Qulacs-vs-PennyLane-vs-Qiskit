@@ -7,7 +7,11 @@ The benchmark compares:
 - **PennyLane (default.qubit and lightning.qubit)**  
 - **Qiskit Aer (CPU and GPU)**
 
-### 🚀 **Project Overview**
+## Interpreting the timings
+
+Compare runs with the same circuit size, differentiation method and device. Timing a training step includes the cost of gradient evaluation, so differences between parameter-shift and finite-difference runs cannot be attributed solely to simulator speed.
+
+## Project overview
 
 This benchmarking project evaluates the performance of quantum neural networks (QNNs) for different quantum simulators and backends using a **Variational Quantum Circuit (VQC)**. Execution time measurements are plotted for a variety of **quantum backends** in CPU and GPU configurations, providing insights into their relative performance.
 
