@@ -27,16 +27,14 @@ The following plots show the execution times for the different quantum simulator
 2. **PennyLane (default.qubit and lightning.qubit) Performance**
 3. **Comparison of Qulacs, PennyLane, and Qiskit on CPU & GPU**
 
-### 📂 **Project Files**
+## Open the notebook
 
-- `benchmark_graph1.png`: Qulacs CPU vs Qulacs GPU
-- `benchmark_graph2.png`: Qulacs CPU vs PennyLane CPU (default and lightning)
-- `benchmark_graph3.png`: Qulacs CPU vs PennyLane CPU vs Qiskit CPU/GPU
+- [benchmark.ipynb](benchmark.ipynb)
 
-### ⚙️ **How to Run**
+To work locally with Jupyter installed, run
 
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/yourusername/quantum-circuit-benchmarking.git
-   cd quantum-circuit-benchmarking
+```bash
+git clone https://github.com/pharoh673/Quantum-Benchmarking-Qulacs-vs-PennyLane-vs-Qiskit.git
+cd Quantum-Benchmarking-Qulacs-vs-PennyLane-vs-Qiskit
+jupyter notebook
+```
